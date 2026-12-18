@@ -1,0 +1,37 @@
+{
+  "title": "Trouble Everywhere",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Trouble Everywhere.mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Trouble Everywhere.Indonesian.srt",
+      "cues": 1516,
+      "default": true
+    },
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "Trouble Everywhere.Indonesian [Original] (forced).srt",
+      "cues": 35,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Trouble Everywhere.English.srt",
+      "cues": 1412,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T13:09:39Z"
+}
